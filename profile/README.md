@@ -1,13 +1,35 @@
-# 🌟 Welcome to **RESOWAVE (Pvt) Ltd.** 🌟  
+<a href="https://resowave-dev.github.io">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+    <img alt="ResoWave. Signals where others can't reach." src="assets/banner-light.svg" width="100%">
+  </picture>
+</a>
 
-🚀 *Innovation in Progress!* 🛠️  
-We’re a dynamic R&D tech team crafting the future, one line of code (and a sprinkle of magic) at a time. Stay patient—**big waves** are coming! 🌊✨  
+### Electronics R&D from Sri Lanka
 
-**Hold tight—amazing things take time!** ⏳💡  
-Thank you for your support. Let’s reshape tomorrow, *together*. 🌍🤝  
+ResoWave turns resonance research into hardware. We're building electronics that keep a signal alive through the materials that usually stop it.
 
----  
-*Stay tuned… more exciting updates soon!* 🔜🎉  
+Quietly, for now.
 
-![resowave-logo-v1](https://github.com/user-attachments/assets/b009f8d1-1e48-492e-a456-e2bdb5890a6f)
+```console
+$ resowave --status
+carrier   ....  locked
+coupling  ....  in tune
+medium    ....  ██████████
+next wave ....  soon
+```
 
+<details>
+<summary><code>psst</code></summary>
+<br>
+
+`01110111 01100001 01110110 01100101`
+
+You found the carrier. Keep listening.
+
+</details>
+
+---
+
+<sub>© 2026 ResoWave (Pvt) Ltd. · <a href="https://resowave-dev.github.io">resowave-dev.github.io</a> · listening at resonance</sub>
